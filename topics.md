@@ -893,7 +893,7 @@
 - [geziyor/geziyor](https://github.com/geziyor/geziyor) - Geziyor, blazing fast web crawling & scraping framework for Go. Supports JS rendering.
 - [projectdiscovery/katana](https://github.com/projectdiscovery/katana) - A next-generation crawling and spidering framework.
 - [goclone-dev/goclone](https://github.com/goclone-dev/goclone) - Website Cloner - Utilizes powerful Go routines to clone websites to your computer within seconds.
-- [naiba/proxy-in-a-box](https://github.com/naiba/proxy-in-a-box) - Automatic proxy pool for web scraping - crawls, validates, and rotates proxies with rate limiting and MITM support
+- [naiba/proxy-in-a-box](https://github.com/naiba/proxy-in-a-box) - :package: Automatic proxy pool for web scraping - crawls, validates, and rotates proxies with rate limiting and MITM support
 - [iawia002/lux](https://github.com/iawia002/lux) - 👾 Fast and simple video download library and CLI tool written in Go
 
 ## cryptocurrency 
@@ -1888,7 +1888,7 @@
 - [sdgmf/go-project-sample](https://github.com/sdgmf/go-project-sample) - Introduce the best practice experience of Go project with a complete project example.通过一个完整的项目示例介绍Go语言项目的最佳实践经验.
 - [arp242/goatcounter](https://github.com/arp242/goatcounter) - Easy web analytics. No tracking of personal data.
 - [ory/fosite](https://github.com/ory/fosite) - Extensible security first OAuth 2.0 and OpenID Connect SDK for Go.
-- [naiba/proxy-in-a-box](https://github.com/naiba/proxy-in-a-box) - Automatic proxy pool for web scraping - crawls, validates, and rotates proxies with rate limiting and MITM support
+- [naiba/proxy-in-a-box](https://github.com/naiba/proxy-in-a-box) - :package: Automatic proxy pool for web scraping - crawls, validates, and rotates proxies with rate limiting and MITM support
 - [jeyem/mogo](https://github.com/jeyem/mogo) - mogo provides a faster usage of mongo with mgo behind
 - [parnurzeal/gorequest](https://github.com/parnurzeal/gorequest) - GoRequest -- Simplified HTTP client ( inspired by nodejs SuperAgent )
 - [asticode/go-astilectron-bundler](https://github.com/asticode/go-astilectron-bundler) - Bundle your Astilectron app with ease
@@ -3985,7 +3985,7 @@
 
 ## self-hosted 
 
-- [jub0t/Concat](https://github.com/jub0t/Concat) - The open-source CapCut alternative.
+- [jub0t/Concat](https://github.com/jub0t/Concat) - The open-source CapCut alternative (with MCP).
 - [serveroshq/panel](https://github.com/serveroshq/panel) - The open source ServerOS panel: one place to run the Linux servers you already own.
 - [furyteamtop/fury-antidetect-browser](https://github.com/furyteamtop/fury-antidetect-browser) - Free, open-source anti-detect browser. A Chromium 158 fork that spoofs the fingerprint in C++ rather than with injected JavaScript, with per-profile personas and proxies, a built-in MCP server for AI 
 - [wangwanjie/gately](https://github.com/wangwanjie/gately) - Self-hosted gateway with a web UI: reverse proxy, automatic HTTPS, DDNS, NAT traversal, WAF and fail2ban-style bans in one binary.
