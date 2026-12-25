@@ -475,7 +475,7 @@
 - [iddoeldor/frida-snippets](https://github.com/iddoeldor/frida-snippets) - Hand-crafted Frida examples
 - [dweinstein/awesome-frida](https://github.com/dweinstein/awesome-frida) - Awesome Frida - A curated list of Frida resources http://www.frida.re/ (https://github.com/frida/frida)
 - [corellium/corellium-android-unpacking](https://github.com/corellium/corellium-android-unpacking) - Android Unpacking Automation using Corellium Devices
-- [kaina404/FlutterStory](https://github.com/kaina404/FlutterStory) - 🔥 FlutterStory — Awesome Flutter Project. 基于 Flutter 打造的高还原度豆瓣客户端，完整覆盖首页、书影音、小组、市集及个人中心，兼顾原生级交互体验与跨平台开发实践。
+- [kaina404/FlutterDouban](https://github.com/kaina404/FlutterDouban) - 🔥 FlutterStory — Awesome Flutter Project. 基于 Flutter 打造的高还原度豆瓣客户端，完整覆盖首页、书影音、小组、市集及个人中心，兼顾原生级交互体验与跨平台开发实践。
 - [flutter-team-archive/plugins](https://github.com/flutter-team-archive/plugins) - Plugins for Flutter maintained by the Flutter team
 - [crazycodeboy/awesome-flutter-cn](https://github.com/crazycodeboy/awesome-flutter-cn) - 一个很棒的Flutter学习资源，官方教程，插件，工具，文章，App，视频教程等的资源列表
 - [flutter/flutter](https://github.com/flutter/flutter) - Flutter makes it easy and fast to build beautiful apps for mobile and beyond
@@ -963,9 +963,9 @@
 - [xieyezi/flutter-shopping-AiRi](https://github.com/xieyezi/flutter-shopping-AiRi) - A shopping App developed based on Flutter, covering common features of shopping apps.
 - [wuba/Fair](https://github.com/wuba/Fair) - A Flutter package used to update widget tree dynamically. Fair提供一整套Flutter动态化解决方案
 - [jonataslaw/getx](https://github.com/jonataslaw/getx) - Open screens/snackbars/dialogs/bottomSheets without context, manage states and inject dependencies easily with Get.
-- [letsar/flutter_slidable](https://github.com/letsar/flutter_slidable) - A Flutter implementation of slidable list item with directional slide actions.
+- [letsar/flutter_slidable](https://github.com/letsar/flutter_slidable) - Swipe actions for your Flutter list items, with customizable motions
 - [fluttercandies/flutter_asset_generator](https://github.com/fluttercandies/flutter_asset_generator) - Generate an R file for mapping all assets. Supports preview of image.
-- [kaina404/FlutterStory](https://github.com/kaina404/FlutterStory) - 🔥 FlutterStory — Awesome Flutter Project. 基于 Flutter 打造的高还原度豆瓣客户端，完整覆盖首页、书影音、小组、市集及个人中心，兼顾原生级交互体验与跨平台开发实践。
+- [kaina404/FlutterDouban](https://github.com/kaina404/FlutterDouban) - 🔥 FlutterStory — Awesome Flutter Project. 基于 Flutter 打造的高还原度豆瓣客户端，完整覆盖首页、书影音、小组、市集及个人中心，兼顾原生级交互体验与跨平台开发实践。
 - [flutter-team-archive/plugins](https://github.com/flutter-team-archive/plugins) - Plugins for Flutter maintained by the Flutter team
 - [alibaba/flutter-go](https://github.com/alibaba/flutter-go) - flutter 开发者帮助 APP，包含 flutter 常用 140+ 组件的demo 演示与中文文档
 - [flutter/flutter](https://github.com/flutter/flutter) - Flutter makes it easy and fast to build beautiful apps for mobile and beyond
@@ -1299,7 +1299,7 @@
 - [fluttercandies/wechat_flutter](https://github.com/fluttercandies/wechat_flutter) - wechat_flutter is Flutter version WeChat, an excellent Flutter instant messaging IM open source library!
 - [lukepighetti/fluro](https://github.com/lukepighetti/fluro) - Fluro is a Flutter routing library that adds flexible routing options like wildcards, named parameters and clear route definitions.
 - [fluttercommunity/chewie](https://github.com/fluttercommunity/chewie) - The video player for Flutter with a heart of gold
-- [letsar/flutter_slidable](https://github.com/letsar/flutter_slidable) - A Flutter implementation of slidable list item with directional slide actions.
+- [letsar/flutter_slidable](https://github.com/letsar/flutter_slidable) - Swipe actions for your Flutter list items, with customizable motions
 - [CaiJingLong/flutter_ijkplayer](https://github.com/CaiJingLong/flutter_ijkplayer) - ijkplayer for flutter
 - [fluttercandies/flutter_asset_generator](https://github.com/fluttercandies/flutter_asset_generator) - Generate an R file for mapping all assets. Supports preview of image.
 - [ahyangnb/tiktok_flutter](https://github.com/ahyangnb/tiktok_flutter) - This is an open source tiktok version of Flutter. The pursuit of the ultimate experience, high-quality code, welcome a big fan to come and learn.
@@ -1307,7 +1307,7 @@
 - [fluttercandies/flutter_candies](https://github.com/fluttercandies/flutter_candies) - custom flutter candies(widgets) for you to build flutter app easily, enjoy it
 - [songxiaoliang/visitor-flutter](https://github.com/songxiaoliang/visitor-flutter) - flutter 视频类客户端
 - [alibaba/fish-redux](https://github.com/alibaba/fish-redux) - An assembled flutter application framework.
-- [kaina404/FlutterStory](https://github.com/kaina404/FlutterStory) - 🔥 FlutterStory — Awesome Flutter Project. 基于 Flutter 打造的高还原度豆瓣客户端，完整覆盖首页、书影音、小组、市集及个人中心，兼顾原生级交互体验与跨平台开发实践。
+- [kaina404/FlutterDouban](https://github.com/kaina404/FlutterDouban) - 🔥 FlutterStory — Awesome Flutter Project. 基于 Flutter 打造的高还原度豆瓣客户端，完整覆盖首页、书影音、小组、市集及个人中心，兼顾原生级交互体验与跨平台开发实践。
 - [flutter-team-archive/plugins](https://github.com/flutter-team-archive/plugins) - Plugins for Flutter maintained by the Flutter team
 - [q805699513/flutter_books](https://github.com/q805699513/flutter_books) - Panda看书，Flutter 小说阅读 App
 - [best-flutter/flutter_swiper](https://github.com/best-flutter/flutter_swiper) - The best swiper for flutter , with multiple layouts, infinite loop. Compatible with Android & iOS.
@@ -2205,7 +2205,7 @@
 - [sensepost/objection](https://github.com/sensepost/objection) - 📱 objection - runtime mobile exploration
 - [iddoeldor/frida-snippets](https://github.com/iddoeldor/frida-snippets) - Hand-crafted Frida examples
 - [dweinstein/awesome-frida](https://github.com/dweinstein/awesome-frida) - Awesome Frida - A curated list of Frida resources http://www.frida.re/ (https://github.com/frida/frida)
-- [kaina404/FlutterStory](https://github.com/kaina404/FlutterStory) - 🔥 FlutterStory — Awesome Flutter Project. 基于 Flutter 打造的高还原度豆瓣客户端，完整覆盖首页、书影音、小组、市集及个人中心，兼顾原生级交互体验与跨平台开发实践。
+- [kaina404/FlutterDouban](https://github.com/kaina404/FlutterDouban) - 🔥 FlutterStory — Awesome Flutter Project. 基于 Flutter 打造的高还原度豆瓣客户端，完整覆盖首页、书影音、小组、市集及个人中心，兼顾原生级交互体验与跨平台开发实践。
 - [flutter-team-archive/plugins](https://github.com/flutter-team-archive/plugins) - Plugins for Flutter maintained by the Flutter team
 - [crazycodeboy/awesome-flutter-cn](https://github.com/crazycodeboy/awesome-flutter-cn) - 一个很棒的Flutter学习资源，官方教程，插件，工具，文章，App，视频教程等的资源列表
 - [flutter/flutter](https://github.com/flutter/flutter) - Flutter makes it easy and fast to build beautiful apps for mobile and beyond
@@ -2879,6 +2879,7 @@
 
 ## others 
 
+- [tu95/Skypro](https://github.com/tu95/Skypro) - Prevent target apps from detecting AI Computer Use clicks on macOS — 100% zero hooks, SIP enabled, pure Kernel Virtual HID (Apple Silicon)
 - [Cyenoch/mygoui](https://github.com/Cyenoch/mygoui) - Native Go UI components for MyGo with a shadcn-inspired style
 - [aozorae/EdgeSSH](https://github.com/aozorae/EdgeSSH) - 基于 Cloudflare Workers 的轻量 WebSSH 工作台，支持主机管理、加密存储、SFTP、进程监控与地球可视化。A lightweight WebSSH workspace on Cloudflare Workers with host management, encrypted storage, SFTP, process monitoring and globe visual
 - [Alpenl/iris](https://github.com/Alpenl/iris) - 基于 mpv 的高性能照片/视频播放器（GPUI + libmpv，macOS / Windows）
@@ -3194,7 +3195,7 @@
 - [uber-go/atomic](https://github.com/uber-go/atomic) - Wrapper types for sync/atomic which enforce atomic access
 - [phongna07/toptop-clone](https://github.com/phongna07/toptop-clone) - A fullstack TikTok clone with Nextjs, Prisma, trpc
 - [bufbuild/buf](https://github.com/bufbuild/buf) - The best way of working with Protocol Buffers.
-- [pingapi/apigo](https://github.com/pingapi/apigo) - ApiGo是低代码开发平台，多数据库插件化数据源框架，深度整合SpringBoot和Mybatis实现动态数据源和动态SQL，可视化编写SQL快速发布接口
+- [pingapi/apigo](https://github.com/pingapi/apigo) - ApiGo 是企业数据 API 访问平台，sql2api，多数据库插件化数据源框架。 支WorkBuddy、千问办公等 AI 办公平台 MCP 接入，可通过对话即可开发接口。平台支持接入多类型数据源，实现快速发布成安全受控访问的REST API 和MCP
 - [q2316367743/es-client](https://github.com/q2316367743/es-client) - elasticsearch客户端，issue请前往码云：https://gitee.com/qiaoshengda/es-client
 - [go-slog/awesome-slog](https://github.com/go-slog/awesome-slog) - Collection of log/slog related projects.
 - [xflxfl/HSN-Phone-Attack](https://github.com/xflxfl/HSN-Phone-Attack) - 基于Arduino+SIM800制作的呼死你设备，详情请看我在t00ls的投稿：https://www.t00ls.net/articles-38948.html
@@ -4003,6 +4004,7 @@
 
 ## self-hosted 
 
+- [imetn/homelab-os](https://github.com/imetn/homelab-os) - OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways
 - [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) - The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.
 - [fanbuz/ipweave](https://github.com/fanbuz/ipweave) - Hybrid GeoIP aggregator: offline v4/v6 precision meets live ASN intelligence in one tiny container | 多源 IP 情报聚合网关：离线双库微秒直查 + 实时 ASN 补全 + 零停机热更新
 - [jub0t/Concat](https://github.com/jub0t/Concat) - The open-source CapCut alternative (with MCP).
