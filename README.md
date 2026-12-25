@@ -224,7 +224,7 @@
 - [fluttercandies/wechat_flutter](https://github.com/fluttercandies/wechat_flutter) - wechat_flutter is Flutter version WeChat, an excellent Flutter instant messaging IM open source library!
 - [lukepighetti/fluro](https://github.com/lukepighetti/fluro) - Fluro is a Flutter routing library that adds flexible routing options like wildcards, named parameters and clear route definitions.
 - [fluttercommunity/chewie](https://github.com/fluttercommunity/chewie) - The video player for Flutter with a heart of gold
-- [letsar/flutter_slidable](https://github.com/letsar/flutter_slidable) - A Flutter implementation of slidable list item with directional slide actions.
+- [letsar/flutter_slidable](https://github.com/letsar/flutter_slidable) - Swipe actions for your Flutter list items, with customizable motions
 - [CaiJingLong/flutter_ijkplayer](https://github.com/CaiJingLong/flutter_ijkplayer) - ijkplayer for flutter
 - [fluttercandies/flutter_asset_generator](https://github.com/fluttercandies/flutter_asset_generator) - Generate an R file for mapping all assets. Supports preview of image.
 - [ahyangnb/tiktok_flutter](https://github.com/ahyangnb/tiktok_flutter) - This is an open source tiktok version of Flutter. The pursuit of the ultimate experience, high-quality code, welcome a big fan to come and learn.
@@ -234,7 +234,7 @@
 - [alibaba/fish-redux](https://github.com/alibaba/fish-redux) - An assembled flutter application framework.
 - [jayden320/flutter_shuqi](https://github.com/jayden320/flutter_shuqi) - 高仿书旗小说 Flutter版，支持iOS、Android
 - [luhenchang/flutter_study](https://github.com/luhenchang/flutter_study) - 三天学会Flutter
-- [kaina404/FlutterStory](https://github.com/kaina404/FlutterStory) - 🔥 FlutterStory — Awesome Flutter Project. 基于 Flutter 打造的高还原度豆瓣客户端，完整覆盖首页、书影音、小组、市集及个人中心，兼顾原生级交互体验与跨平台开发实践。
+- [kaina404/FlutterDouban](https://github.com/kaina404/FlutterDouban) - 🔥 FlutterStory — Awesome Flutter Project. 基于 Flutter 打造的高还原度豆瓣客户端，完整覆盖首页、书影音、小组、市集及个人中心，兼顾原生级交互体验与跨平台开发实践。
 - [flutter-team-archive/plugins](https://github.com/flutter-team-archive/plugins) - Plugins for Flutter maintained by the Flutter team
 - [q805699513/flutter_books](https://github.com/q805699513/flutter_books) - Panda看书，Flutter 小说阅读 App
 - [best-flutter/flutter_swiper](https://github.com/best-flutter/flutter_swiper) - The best swiper for flutter , with multiple layouts, infinite loop. Compatible with Android & iOS.
@@ -258,6 +258,7 @@
 
 ## Go 
 
+- [imetn/homelab-os](https://github.com/imetn/homelab-os) - OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways
 - [Cyenoch/mygoui](https://github.com/Cyenoch/mygoui) - Native Go UI components for MyGo with a shadcn-inspired style
 - [yldm-ai/nodra](https://github.com/yldm-ai/nodra) - Concurrency-safe reactive state store for Go desktop apps: a versioned Store with selectors, undo/redo, composable persistence and async actions.
 - [deviseo/transit-hub](https://github.com/deviseo/transit-hub) - A multi-upstream operations hub for self-hosted API services built with sub2api or new-api.
@@ -1002,7 +1003,7 @@
 - [blueboy-tm/flutter_v2ray](https://github.com/blueboy-tm/flutter_v2ray) - A plugin that allow you to making v2ray connection
 - [ssssssss-team/spider-flow](https://github.com/ssssssss-team/spider-flow) - 新一代爬虫平台，以图形化方式定义爬虫流程，不写代码即可完成爬虫。
 - [dromara/orion-visor](https://github.com/dromara/orion-visor) - 一款高颜值、现代化的自动化运维及轻量堡垒机，提供全面的服务器智能运维解决方案。支持资产管理分组、多协议访问(SSH、SFTP、RDP、VNC)、实时系统监控与智能告警、文件上传下载、在线编辑、命令批量执行、多主机文件分发和计划任务配置(通过 cron 表达式)等功能，确保高效安全的运维体验。适用于 Linux 和 Windows 系统的运维管理。
-- [pingapi/apigo](https://github.com/pingapi/apigo) - ApiGo是低代码开发平台，多数据库插件化数据源框架，深度整合SpringBoot和Mybatis实现动态数据源和动态SQL，可视化编写SQL快速发布接口
+- [pingapi/apigo](https://github.com/pingapi/apigo) - ApiGo 是企业数据 API 访问平台，sql2api，多数据库插件化数据源框架。 支WorkBuddy、千问办公等 AI 办公平台 MCP 接入，可通过对话即可开发接口。平台支持接入多类型数据源，实现快速发布成安全受控访问的REST API 和MCP
 - [continew-org/continew-admin](https://github.com/continew-org/continew-admin) - 🔥Almost 最佳规范🔥 AI 编程纪元，从 ContiNew & AI Native Coding 开始优雅编码。高质量多租户中后台管理系统框架：前端 React 19 & shadcn/ui & Tailwind CSS，后端 Spring Boot 4 & ContiNew Starter，开箱即用，持续提供舒适的开发体验。
 - [wimoor-erp/wimoor](https://github.com/wimoor-erp/wimoor) - 
 - [alibaba/COLA](https://github.com/alibaba/COLA) - 🥤 COLA: Clean Object-oriented & Layered Architecture
@@ -1536,6 +1537,7 @@
 
 ## Swift 
 
+- [tu95/Skypro](https://github.com/tu95/Skypro) - Prevent target apps from detecting AI Computer Use clicks on macOS — 100% zero hooks, SIP enabled, pure Kernel Virtual HID (Apple Silicon)
 - [onekb/OpenUU](https://github.com/onekb/OpenUU) - 
 - [Saffsanity/sill](https://github.com/Saffsanity/sill) - Any window from your Mac, live on your iPhone or iPad. Touch, Apple Pencil, trackpad and keys. Free, open source, no servers.
 - [missuo/tamio](https://github.com/missuo/tamio) - Native SSH client for macOS: Ghostty terminal, dual-pane SFTP, live server status, E2EE iCloud sync and an MCP server for agents.
