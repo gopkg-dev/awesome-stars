@@ -179,6 +179,7 @@
 
 ## CSS 
 
+- [yasirnoori/unslop-dashboard](https://github.com/yasirnoori/unslop-dashboard) - A Claude skill that turns a vibecoded dashboard into one that looks designed.
 - [dan5py/turborepo-shadcn-ui](https://github.com/dan5py/turborepo-shadcn-ui) - Turborepo starter with shadcn/ui pre-configured.
 - [s8sg/goflow](https://github.com/s8sg/goflow) - A Golang based high performance, scalable and distributed workflow framework
 - [jszls65/amazon_stream](https://github.com/jszls65/amazon_stream) - Amazon Marketing Stream API 订阅, 亚马逊广告小时级别数据订阅, 亚马逊订单小时级别数据订阅
@@ -215,7 +216,7 @@
 - [xieyezi/flutter-shopping-AiRi](https://github.com/xieyezi/flutter-shopping-AiRi) - A shopping App developed based on Flutter, covering common features of shopping apps.
 - [macosui/macos_ui](https://github.com/macosui/macos_ui) - Flutter widgets and themes implementing the current macOS design language.
 - [wuba/Fair](https://github.com/wuba/Fair) - A Flutter package used to update widget tree dynamically. Fair提供一整套Flutter动态化解决方案
-- [ComicSparks/pikapika](https://github.com/ComicSparks/pikapika) - bika 哔咔 全平台客户端。A comic browser，support Android / iOS / MacOS / Windows / Linux.
+- [ComicSparks/pikapika](https://github.com/ComicSparks/pikapika) - bika 哔咔 全平台客户端。支持Ai上色。A comic browser，support Android / iOS / MacOS / Windows / Linux.
 - [jonataslaw/getx](https://github.com/jonataslaw/getx) - Open screens/snackbars/dialogs/bottomSheets without context, manage states and inject dependencies easily with Get.
 - [DingMouRen/flutter_tiktok](https://github.com/DingMouRen/flutter_tiktok) - Flutter Tiktok 抖音实战  🍰🍓🍖🍟🍕🍔
 - [mjl0602/flutter_tiktok](https://github.com/mjl0602/flutter_tiktok) - Flutter tiktok short video app.
@@ -258,6 +259,7 @@
 
 ## Go 
 
+- [SuInk/snowremote](https://github.com/SuInk/snowremote) - 
 - [imetn/homelab-os](https://github.com/imetn/homelab-os) - OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways
 - [Cyenoch/mygoui](https://github.com/Cyenoch/mygoui) - Native Go UI components for MyGo with a shadcn-inspired style
 - [yldm-ai/nodra](https://github.com/yldm-ai/nodra) - Concurrency-safe reactive state store for Go desktop apps: a versioned Store with selectors, undo/redo, composable persistence and async actions.
@@ -1346,6 +1348,7 @@
 
 ## Python 
 
+- [SZK01010101010101/tesla-rootssh](https://github.com/SZK01010101010101/tesla-rootssh) - 特斯拉车机一键 Root + SSH 通道（Windows / macOS）—— U 盘 udev REMOVE_CMD 触发 + 反向 SSH 隧道
 - [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) - Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).
 - [aliasmode/aliasmode-chromium](https://github.com/aliasmode/aliasmode-chromium) - AliasMode Chromium — open-source Chromium engine built on top of Apostate
 - [gee-fox/geefox](https://github.com/gee-fox/geefox) - GeeFox — An AI agent-powered, no-code visual web scraper that generates, fixes, and iterates scraping workflows with a single natural language prompt, designed for data collection, web scraping, and a
@@ -1499,7 +1502,7 @@
 - [rathole-org/rathole](https://github.com/rathole-org/rathole) - A lightweight and high-performance reverse proxy for NAT traversal, written in Rust. An alternative to frp and ngrok.
 - [Codex-Pool/Codex-Pool](https://github.com/Codex-Pool/Codex-Pool) - Self-hosted Codex/OpenAI compatible gateway and admin console with a stable personal edition.
 - [lurenjia534/r-wg](https://github.com/lurenjia534/r-wg) - 
-- [donutbrowser/donutbrowser](https://github.com/donutbrowser/donutbrowser) - The Most Private Anti-Detect Browser 🍩
+- [donutbrowser/donutbrowser](https://github.com/donutbrowser/donutbrowser) - The most private anti-detect browser for macOS, Windows and Linux. Open source, no account, no telemetry. Each profile has its own fingerprint, cookies and proxy or VPN.
 - [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) - Browser automation CLI for AI agents
 - [farion1231/cc-switch](https://github.com/farion1231/cc-switch) - A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io
 - [Le1a/LokiPool](https://github.com/Le1a/LokiPool) - 一个使用Rust编写的SOCKS5代理池管理工具，能够自动测速、管理多个代理服务器，提供高效稳定的匿名代理服务。
